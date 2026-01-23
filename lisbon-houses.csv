@@ -11,12 +11,12 @@ Id,Condition,PropertyType,PropertySubType,Bedrooms,Bathrooms,AreaNet,AreaGross,P
 110,Used,Homes,Apartment,5,3,286,572,0,38.7632,-9.1687,Portugal,Lisboa,Lisboa,Lumiar,2927,925000
 111,Used,Homes,Apartment,2,1,68,136,0,38.7449,-9.1209,Portugal,Lisboa,Lisboa,Marvila,2881,170000
 112,Used,Homes,Apartment,3,2,97,194,0,38.7077,-9.2059,Portugal,Lisboa,Lisboa,Belem,3542,440000
-113,Used,Homes,Apartment,2,2,72,144,0,38.7122,-9.1299,Portugal,Lisboa,Lisboa,Santa Maria Maior,4807,235000
-114,Used,Homes,Apartment,3,2,120,240,0,38.7796,-9.0938,Portugal,Lisboa,Lisboa,Parque das Nacoes,4162,565000
-115,Used,Homes,Apartment,1,1,65,130,0,38.7807,-9.1628,Portugal,Lisboa,Lisboa,Santa Clara,2393,217000
+113,,Homes,Apartment,2,2,72,144,0,38.7122,-9.1299,Portugal,Lisboa,Lisboa,Santa Maria Maior,4807,235000
+114,Used,Homes,,3,2,120,240,0,38.7796,-9.0938,Portugal,Lisboa,Lisboa,Parque das Nacoes,4162,565000
+115,Used,Homes,Apartment,1,1,65,130,0,38.7807,,Portugal,Lisboa,Lisboa,Santa Clara,2393,217000
 116,Used,Homes,Apartment,4,2,137,274,0,38.7463,-9.1439,Portugal,Lisboa,Lisboa,Alvalade,3623,450000
 117,Used,Homes,Apartment,1,1,63,126,0,38.7269,-9.1649,Portugal,Lisboa,Lisboa,Campolide,3036,115000
-118,Used,Homes,Apartment,2,1,70,140,0,38.7102,-9.1491,Portugal,Lisboa,Lisboa,Misericordia,5112,490000
+118,Used,Homes,Apartment,2,1,70,140,0,,-9.1491,Portugal,Lisboa,Lisboa,Misericordia,5112,490000
 119,Used,Homes,Apartment,3,2,101,202,0,38.7622,-9.1536,Portugal,Lisboa,Lisboa,Lumiar,2927,350000
 120,Used,Homes,Apartment,2,1,56,112,0,38.7842,-9.1660,Portugal,Lisboa,Lisboa,Santa Clara,2393,178000
 121,Used,Homes,Apartment,3,2,90,180,0,38.7445,-9.1913,Portugal,Lisboa,Lisboa,Benfica,2727,249000
